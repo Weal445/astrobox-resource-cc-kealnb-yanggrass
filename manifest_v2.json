@@ -30,7 +30,7 @@
     }
   ],
   "downloads": {
-    "xmrw5": {
+    "xmrw5xring": {
       "version": "1.2.0",
       "file_name": "downloads/羊了个羊-方屏款.rpk",
       "versionCode": 7
@@ -40,12 +40,7 @@
       "file_name": "downloads/羊了个羊-方屏款.rpk",
       "versionCode": 7
     },
-    "xmrw5xring": {
-      "version": "1.2.0",
-      "file_name": "downloads/羊了个羊-方屏款.rpk",
-      "versionCode": 7
-    },
-    "xmb9p": {
+    "xmrw5": {
       "version": "1.2.0",
       "file_name": "downloads/羊了个羊-方屏款.rpk",
       "versionCode": 7
@@ -55,12 +50,17 @@
       "file_name": "downloads/羊了个羊-方屏款.rpk",
       "versionCode": 7
     },
-    "xmb10nfc": {
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
       "version": "1.2.0",
       "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
       "versionCode": 7
     },
-    "xmb10": {
+    "xmb10nfc": {
       "version": "1.2.0",
       "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
       "versionCode": 7
