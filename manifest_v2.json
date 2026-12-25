@@ -1,0 +1,87 @@
+{
+  "item": {
+    "id": "cc.kealnb.yanggrass",
+    "restype": "quick_app",
+    "name": "羊了个羊",
+    "description": "《羊了个羊》一款腕上叠牌消除游戏\n\n清新的田园画风，搭配细腻的卡通牌面\n层层叠放的卡牌，藏着不同的破局思路\n轻触选取卡牌，集齐三张相同图案即可消除\n\n有限的七格牌槽，考验每一步的取舍\n随着牌面逐层展开，策略也随之变化\n\n自由设定关卡难度\n探索更多牌局组合\n三色草地背景可调\n\n采用高级算法 点击无延迟 \n流畅开心的结束这一把对局\n在方寸腕间，享受片刻专注与从容",
+    "preview": [
+      "media/04-首页-336x480.png",
+      "media/06-第二关游戏中-336x480.png",
+      "media/08-复活-336x480.png",
+      "media/01-手环10-11-第二关-212x520.png",
+      "media/06-手环11-首页-212x520.png",
+      "media/03-红米手表5-6-第二关-432x514.png",
+      "media/07-手环9Pro-自定义关卡-336x480.png"
+    ],
+    "icon": "media/羊了个羊-主图标.png",
+    "cover": "media/羊了个羊-宣传图.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "KEAL官网",
+      "url": "https://kealnb.cc",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.2.0",
+      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
