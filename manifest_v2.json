@@ -81,7 +81,5 @@
       "versionCode": 7
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
